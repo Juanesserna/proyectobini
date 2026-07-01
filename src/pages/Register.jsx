@@ -29,7 +29,7 @@ const Register = () => {
                 email: form.email,
                 password: form.password,
                 // ⚠️ Ajusta este ID según el rol real en tu tabla Roles
-                roles: [2],
+                roles: [1],
             });
             setSuccess("Usuario registrado correctamente");
             setTimeout(() => navigate("/login"), 1500);
